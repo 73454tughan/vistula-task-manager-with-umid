@@ -10,5 +10,5 @@ Configure `config.json` with the URL and publishable key of a Supabase demo proj
 
 ## Team contributions
 
-Incoming contribution PR: pending.
+Incoming contribution PR: https://github.com/73454tughan/vistula-task-manager-with-umid/pull/1 (merged).
 Outgoing contribution PR: https://github.com/vistula-team-project-72995/vistula-task-manager/pull/1
